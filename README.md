@@ -1,31 +1,10 @@
-# Enchanté ! Moi c'est Romane !
+### Romane Hardouin
 
-## Ce qui m'anime
+Étudiante en 4e année d'école d'ingénieur à l'ESIEA (majeure IA & Data), je cherche un **stage de 4 mois à partir d'avril 2027** dans le domaine de la **recherche en Intelligence Artificielle**[cite: 1].
 
-### L'IA, découverte en Finlande
-J'ai vraiment découvert le fonctionnement technologique de l'intelligence artificielle pendant mon semestre d'échange
-à Kokkola, en Finlande. Le cours partait des bases du traitement de données et allait
-jusqu'au deep learning, aux LLM et au traitement du langage naturel. C'est là que
-j'ai compris que c'était le domaine dans lequel je voulais continuer à apprendre.
-Ce qui m'intéresse le plus, c'est le côté théorique : comprendre pourquoi un modèle
-fonctionne, pas seulement le faire tourner.
+Ce qui m'intéresse, c'est de comprendre comment les modèles fonctionnent concrètement et comment les intégrer de manière fiable. L'été dernier, j'ai développé un serveur MCP en Python au sein du laboratoire de mon école pour connecter Claude à une base de vulnérabilités (CVE)[cite: 1]. J'ai aussi passé un semestre en Finlande ou j'ai eu l'occasion de travailler sur du Machine Learning et du Deep Learning appliqué[cite: 1].
 
-Mon stage au laboratoire Learning Data Robotics de l'ESIEA m'a confirmé cette envie.
-J'y ai relié un LLM à une base de vulnérabilités, et je me suis surtout posé une question :
-jusqu'où peut-on faire confiance à ses réponses ? C'est aujourd'hui le sujet qui
-m'intéresse le plus : les biais, les limites et la fiabilité des modèles de langage.
-
-### La suite
-Après mon diplôme d'ingénieure, j'aimerais faire une thèse, en IA.
-Peut-être directement, peut-être après une année de spécialisation en Masteur. Dans tous les cas, je veux faire de la recherche.
-
-## En dehors de l'écran
-
-Le week-end, quand il ne fait pas trop froid, je pars en trekking : une cinquantaine
-de kilomètres sur deux jours habituellement. En semaine, je cours (environ 7 km) et je fais du vélo
-régulièrement.
-
-Je lis beaucoup, surtout des romans et des essais. La philosophie occupe aussi une place dans mon temps libre.
+En dehors de l'écran, je fais de la course à pied, de la randonnée sur plusieurs jours et je lis pas mal de philosophie et d'essais[cite: 1].
 
 Côté langues, je parle anglais (820 au TOEIC), j'ai fait cinq ans de chinois,
 et j'ai appris quelques bases de finnois pendant mon semestre là-bas.
