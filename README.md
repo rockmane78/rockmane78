@@ -1,10 +1,10 @@
 ### Romane Hardouin
 
-Étudiante en 4e année d'école d'ingénieur à l'ESIEA (majeure IA & Data), je cherche un **stage de 4 mois à partir d'avril 2027** dans le domaine de la **recherche en Intelligence Artificielle**[cite: 1].
+Étudiante en 4e année d'école d'ingénieur à l'ESIEA (majeure IA & Data), je cherche un **stage de 4 mois à partir d'avril 2027** dans le domaine de la **recherche en Intelligence Artificielle**.
 
-Ce qui m'intéresse, c'est de comprendre comment les modèles fonctionnent concrètement et comment les intégrer de manière fiable. L'été dernier, j'ai développé un serveur MCP en Python au sein du laboratoire de mon école pour connecter Claude à une base de vulnérabilités (CVE)[cite: 1]. J'ai aussi passé un semestre en Finlande ou j'ai eu l'occasion de travailler sur du Machine Learning et du Deep Learning appliqué[cite: 1].
+Ce qui m'intéresse, c'est de comprendre comment les modèles fonctionnent concrètement et comment les intégrer de manière fiable. L'été dernier, j'ai développé un serveur MCP en Python au sein du laboratoire de mon école pour connecter Claude à une base de vulnérabilités (CVE). J'ai aussi passé un semestre en Finlande ou j'ai eu l'occasion de travailler sur du Machine Learning et du Deep Learning appliqué.
 
-En dehors de l'écran, je fais de la course à pied, de la randonnée sur plusieurs jours et je lis pas mal de philosophie et d'essais[cite: 1].
+En dehors de l'écran, je fais de la course à pied, de la randonnée sur plusieurs jours et je lis pas mal de philosophie et d'essais.
 
 Côté langues, je parle anglais (820 au TOEIC), j'ai fait cinq ans de chinois,
 et j'ai appris quelques bases de finnois pendant mon semestre là-bas.
