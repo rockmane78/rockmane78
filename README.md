@@ -1,12 +1,34 @@
 # Enchanté ! Moi c'est Romane !
 
-Étudiante en école d'ingénieurs à l'**ESIEA**, je suis curieuse de nature et j'aime comprendre comment les choses fonctionnent, en informatique comme ailleurs. Mon domaine de prédilection : **l'intelligence artificielle**.
+## Ce qui m'anime
 
-- J'ai découvert l'IA pendant mon semestre d'échange en **Finlande** (Centria University of Applied Sciences), et depuis je m'intéresse de près au machine learning et à ses fondements théoriques
-- Je m'intéresse à **l'éthique et la fiabilité de l'IA** : biais des LLM, confiance qu'on peut leur accorder (certification *Ethics of AI*, University of Helsinki)
-- Je touche aussi à la **cybersécurité** : serveur MCP reliant un LLM à une base de CVE, pentest (Burp Suite, OWASP ZAP), entropie et clés RSA
-- Objectif : poursuivre en **thèse**, en IA ou en cybersécurité
-- Me contacter : [LinkedIn](https://www.linkedin.com/in/romane-hardouin-87a490337/)
+### L'IA, découverte en Finlande
+J'ai vraiment découvert le fonctionnement technologique de l'intelligence artificielle pendant mon semestre d'échange
+à Kokkola, en Finlande. Le cours partait des bases du traitement de données et allait
+jusqu'au deep learning, aux LLM et au traitement du langage naturel. C'est là que
+j'ai compris que c'était le domaine dans lequel je voulais continuer à apprendre.
+Ce qui m'intéresse le plus, c'est le côté théorique : comprendre pourquoi un modèle
+fonctionne, pas seulement le faire tourner.
+
+Mon stage au laboratoire Learning Data Robotics de l'ESIEA m'a confirmé cette envie.
+J'y ai relié un LLM à une base de vulnérabilités, et je me suis surtout posé une question :
+jusqu'où peut-on faire confiance à ses réponses ? C'est aujourd'hui le sujet qui
+m'intéresse le plus : les biais, les limites et la fiabilité des modèles de langage.
+
+### La suite
+Après mon diplôme d'ingénieure, j'aimerais faire une thèse, en IA.
+Peut-être directement, peut-être après une année de spécialisation en Masteur. Dans tous les cas, je veux faire de la recherche.
+
+## En dehors de l'écran
+
+Le week-end, quand il ne fait pas trop froid, je pars en trekking : une cinquantaine
+de kilomètres sur deux jours habituellement. En semaine, je cours (environ 7 km) et je fais du vélo
+régulièrement.
+
+Je lis beaucoup, surtout des romans et des essais. La philosophie occupe aussi une place dans mon temps libre.
+
+Côté langues, je parle anglais (820 au TOEIC), j'ai fait cinq ans de chinois,
+et j'ai appris quelques bases de finnois pendant mon semestre là-bas.
 
 ## Technologies
 
@@ -31,18 +53,4 @@
 | **Projet Séisme** | Projet scientifique et technique (2e année) | C |
 | **Ants Nest** | Simulation d'une fourmilière | C |
 
-## Langues
-
-- 🇬🇧 **Anglais** : B2 (TOEIC 820)
-- 🇨🇳 **Chinois** : niveau HSK 1 (5 ans en LV3)
-- 🇫🇮 **Finnois** : notions acquises pendant mon semestre en Finlande
-
-## En dehors du code
-
-- **Trekking** : jusqu'à 50 km en 2 jours certains week-ends
-- **Course à pied** et 🚴‍♀️ **vélo**
-- **Lecture** (romans, essais), **philosophie** et **mythologie grecque**
-
-## Statistiques
-
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=rockmane78&show_icons=true&hide_border=true)
+- Me contacter : [LinkedIn](https://www.linkedin.com/in/romane-hardouin-87a490337/)
